@@ -4,8 +4,24 @@
     "imageSrc": "skills/java.svg"
   },
   {
-    "title": "C++",
-    "imageSrc": "skills/cpp.png"
+    "title": "React",
+    "imageSrc": "skills/react.png"
+  },
+  {
+    "title": "MongoDB",
+    "imageSrc": "skills/mongodb.png"
+  },
+  {
+    "title": "Express.js",
+    "imageSrc": "skills/express.svg"
+  },
+  {
+    "title": "Node",
+    "imageSrc": "skills/node.png"
+  },
+  {
+    "title": "JavaScript",
+    "imageSrc": "skills/javascript.svg"
   },
   {
     "title": "HTML",
@@ -16,28 +32,28 @@
     "imageSrc": "skills/css.png"
   },
   {
-    "title": "JavaScript",
-    "imageSrc": "skills/javascript.svg"
+    "title": "Bootstrap",
+    "imageSrc": "skills/bootstrap.svg"
   },
   {
-    "title": "React",
-    "imageSrc": "skills/react.png"
+    "title": "Tailwind",
+    "imageSrc": "skills/tailwind.svg"
   },
   {
-    "title": "Node",
-    "imageSrc": "skills/node.png"
-  },
-  {
-    "title": "Express.js",
-    "imageSrc": "skills/express.svg"
-  },
-  {
-    "title": "MongoDB",
-    "imageSrc": "skills/mongodb.png"
+    "title": "Postman",
+    "imageSrc": "skills/postman.svg"
   },
   {
     "title": "SQL",
     "imageSrc": "skills/sql.svg"
+  },
+  {
+    "title": "C++",
+    "imageSrc": "skills/cpp.png"
+  },
+  {
+    "title": "Python",
+    "imageSrc": "skills/python.svg"
   },
   {
     "title": "Salesforce",

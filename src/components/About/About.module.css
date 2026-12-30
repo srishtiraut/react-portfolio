@@ -90,3 +90,23 @@
     padding-right: 0;
   }
 }
+.content { margin-top: 44px; gap: 40px; }
+
+.aboutItems { gap: 20px; padding: 0; }
+
+.aboutItem {
+  align-items: flex-start;
+  gap: 18px;
+  padding: 16px;
+}
+
+.aboutItem img { flex-shrink: 0; }
+.aboutItem h3 { font-size: 22px; margin-bottom: 6px; }
+.aboutItem p { font-size: 16px; line-height: 1.6; opacity: 0.85; }
+
+@media screen and (max-width: 830px) {
+  .container { padding: 0; }
+  .content { margin-top: 24px; }
+  .aboutItems { margin-top: 0; }
+  .aboutItem { padding: 12px 0; }
+}

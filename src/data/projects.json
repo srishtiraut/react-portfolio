@@ -1,33 +1,74 @@
 [
   {
-    "title": "Project A",
+    "title": "Forever.buy",
+    "imageSrc": "projects/forever-buy.png",
+    "description": "A full-stack eCommerce store with variant-based carts, order management and a role-based admin panel. Checkout supports Stripe, Razorpay and cash on delivery.",
+    "skills": [
+      "MongoDB",
+      "Express",
+      "React",
+      "Node"
+    ],
+    "demo": "https://ecommerce-app-ui.vercel.app/",
+    "source": "https://github.com/srishtiraut/ecommerce-app"
+  },
+  {
+    "title": "Vanilla Calendar",
+    "imageSrc": "projects/vanilla-calendar.png",
+    "description": "A responsive calendar with month, week and day views, event editing and a mini calendar. Built without libraries, with events saved in localStorage.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "demo": "https://vanilla-calendar-puce.vercel.app/",
+    "source": "https://github.com/srishtiraut/vanilla-calendar"
+  },
+  {
+    "title": "Milk Mocha Chrome Extension",
+    "imageSrc": "projects/milkmochaext.png",
+    "description": "Built a desktop chrome extension that shows me 1 of the posts of Milk and Mocha Bears everytime I click on the refresh button since they light up my day.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "demo": "",
+    "source": "https://github.com/srishtiraut/milkmochabear-extension"
+  },
+  {
+    "title": "Project D",
     "imageSrc": "projects/project.png",
     "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node"],
+    "skills": [
+      "React",
+      "Express",
+      "Node"
+    ],
     "demo": "https://www.example.com",
     "source": "https://www.github.com"
   },
   {
-    "title": "Project B",
+    "title": "Project E",
     "imageSrc": "projects/project.png",
     "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node", "Sass"],
+    "skills": [
+      "React",
+      "Express",
+      "Node"
+    ],
     "demo": "https://www.example.com",
     "source": "https://www.github.com"
   },
   {
-    "title": "Project C",
+    "title": "Project F",
     "imageSrc": "projects/project.png",
     "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node"],
-    "demo": "https://www.example.com",
-    "source": "https://www.github.com"
-  },
-  {
-    "title": "Project C",
-    "imageSrc": "projects/project.png",
-    "description": "This is a project made to learn the latest languages by building an app.",
-    "skills": ["React", "Express", "Node"],
+    "skills": [
+      "React",
+      "Express",
+      "Node"
+    ],
     "demo": "https://www.example.com",
     "source": "https://www.github.com"
   }

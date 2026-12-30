@@ -15,8 +15,8 @@ export const About = () => {
                 <li className={styles.aboutItem} >
                     <img src={getImageUrl("about/cursorIcon.png")} alt='cursor-icon'/>
                     <div className={styles.aboutItemText}>
-                        <h3> Javascript Developer</h3>
-                        <p>My work day involves writing scalable and robust JS code for core regulation automation in the automotive industry. My off day looks like me coding and (happily?) debugging on a fun side project.</p>
+                        <h3> Java Full Stack Developer</h3>
+                        <p>My work day involves writing scalable and robust javascript-based code for core regulation automation in the automotive industry. My off day looks like me coding and (happily?) debugging on a fun Java + MERN stack pet project.</p>
                     </div>
                 </li>
                 <li className={styles.aboutItem}>
