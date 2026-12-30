@@ -16,7 +16,7 @@ export const About = () => {
                     <img src={getImageUrl("about/cursorIcon.png")} alt='cursor-icon'/>
                     <div className={styles.aboutItemText}>
                         <h3> Javascript Developer</h3>
-                        <p>My work day involves writing scalable and robust JS code for core regulation automatization in the automotive industry. My off day looks like me coding and (happily?) debugging on a fun side project.</p>
+                        <p>My work day involves writing scalable and robust JS code for core regulation automation in the automotive industry. My off day looks like me coding and (happily?) debugging on a fun side project.</p>
                     </div>
                 </li>
                 <li className={styles.aboutItem}>
@@ -30,7 +30,7 @@ export const About = () => {
                     <img src={getImageUrl("about/serverIcon.png")} alt='server-icon'/>
                     <div className={styles.aboutItemText}>
                         <h3> Problem Solving</h3>
-                        <p>I like to challenge my brain with Data Structures and Algorithms&apos; problems and come up with solutions in C++. This journey has taught me structured thinking and a mindset of continuous improvement. </p>
+                        <p>I like to challenge my brain with Data Structures and Algorithms&apos; problems and come up with solutions in Java and C++. This journey has taught me structured thinking and a mindset of continuous improvement. </p>
                     </div>
                 </li>
                 
